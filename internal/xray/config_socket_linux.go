@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
+	"github.com/gowave-labs/node/internal/config"
 )
 
 const (

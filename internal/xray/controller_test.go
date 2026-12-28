@@ -14,9 +14,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/plugin"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/plugin"
+	"github.com/gowave-labs/node/internal/updater"
 )
 
 func TestLocalCoreTakesPrecedenceOverPanelCore(t *testing.T) {
