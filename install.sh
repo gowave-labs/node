@@ -1,7 +1,7 @@
 #!/bin/sh
 # Install, update, or migrate a native gowave-node node.
 #
-#   sudo sh -c "$(curl -fsSL --connect-timeout 15 --max-time 60 https://raw.githubusercontent.com/aaaSaZaN/gowave-node/main/install.sh)"
+#   sudo sh -c "$(curl -fsSL --connect-timeout 15 --max-time 60 https://raw.githubusercontent.com/gowave-labs/node/main/install.sh)"
 #
 # The same command installs a fresh node, updates an existing native node, or
 # migrates a Docker node container, keeping its environment. Docker is
@@ -133,7 +133,7 @@ validate_runtime() {
     esac
 }
 validate_runtime "$runtime_dir"
-repo=aaaSaZaN/gowave-node
+repo=gowave-labs/node
 version=${GOWAVE_NODE_VERSION:-${REMNANODE_VERSION:-latest}}
 case $version in *[!a-zA-Z0-9.+-]*|'') fail 'Invalid release version.' ;; esac
 log "Architecture: $arch; service manager: $init; release: $version."

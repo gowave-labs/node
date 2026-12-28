@@ -18,7 +18,7 @@ import (
 	"time"
 )
 
-const NodeRepository = "aaaSaZaN/gowave-node"
+const NodeRepository = "gowave-labs/node"
 const CoreRepository = "XTLS/Xray-core"
 const MaxArtifactSize int64 = 128 * 1024 * 1024
 

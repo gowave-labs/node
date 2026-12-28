@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/gowave-labs/node/internal/config"
 )
 
 func TestJWTMiddleware(t *testing.T) {

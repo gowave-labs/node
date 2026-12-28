@@ -1,4 +1,4 @@
-module github.com/aaaSaZaN/gowave-node
+module github.com/gowave-labs/node
 
 go 1.27.1
 

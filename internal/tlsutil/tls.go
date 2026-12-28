@@ -6,7 +6,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
+	"github.com/gowave-labs/node/internal/config"
 )
 
 // setupServerTLS creates a *tls.Config for mtls

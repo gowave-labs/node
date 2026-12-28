@@ -423,7 +423,7 @@ esac
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
             self.assertIn('docker stop -t 10 old-node',events)
             self.assertIn('node status --wait-ready',events)
-            self.assertIn('https://github.com/aaaSaZaN/gowave-node/releases/latest/download/gowave-node-linux-amd64',events)
+            self.assertIn('https://github.com/gowave-labs/node/releases/latest/download/gowave-node-linux-amd64',events)
 
     def test_migration_restart_failure_rollback(self):
         with tempfile.TemporaryDirectory() as directory:

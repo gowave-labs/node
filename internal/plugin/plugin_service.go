@@ -7,7 +7,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/aaaSaZaN/gowave-node/internal/apiutil"
+	"github.com/gowave-labs/node/internal/apiutil"
 	"log"
 	"net/http"
 	"net/netip"

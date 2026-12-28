@@ -4,8 +4,8 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"github.com/aaaSaZaN/gowave-node/internal/apiutil"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
+	"github.com/gowave-labs/node/internal/apiutil"
+	"github.com/gowave-labs/node/internal/updater"
 	"log"
 	"net/http"
 	"os"
@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/integration"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/integration"
 )
 
 // NodeProtocolVersion is the Remnawave node protocol implemented by this API.

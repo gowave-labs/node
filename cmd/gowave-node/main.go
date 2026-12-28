@@ -15,21 +15,21 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/apiutil"
-	"github.com/aaaSaZaN/gowave-node/internal/auth"
-	"github.com/aaaSaZaN/gowave-node/internal/cli"
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/handler"
-	"github.com/aaaSaZaN/gowave-node/internal/internalapi"
-	"github.com/aaaSaZaN/gowave-node/internal/lock"
-	"github.com/aaaSaZaN/gowave-node/internal/logger"
-	"github.com/aaaSaZaN/gowave-node/internal/plugin"
-	"github.com/aaaSaZaN/gowave-node/internal/stats"
-	"github.com/aaaSaZaN/gowave-node/internal/tlsutil"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
+	"github.com/gowave-labs/node/internal/apiutil"
+	"github.com/gowave-labs/node/internal/auth"
+	"github.com/gowave-labs/node/internal/cli"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/handler"
+	"github.com/gowave-labs/node/internal/internalapi"
+	"github.com/gowave-labs/node/internal/lock"
+	"github.com/gowave-labs/node/internal/logger"
+	"github.com/gowave-labs/node/internal/plugin"
+	"github.com/gowave-labs/node/internal/stats"
+	"github.com/gowave-labs/node/internal/tlsutil"
+	"github.com/gowave-labs/node/internal/updater"
+	"github.com/gowave-labs/node/internal/xray"
 )
 
 var AppVersion = "1.0.5"
@@ -197,7 +197,7 @@ func main() {
 	sysInfo := stats.GetSystemInfo()
 	ver, _ := processMgr.GetCoreVersion()
 	box := config.RenderBox(fmt.Sprintf("gowave-node v%s", AppVersion), []string{
-		"Docs → https://aaasazan.github.io/gowave-docs/\nSource → https://github.com/aaaSaZaN/gowave-node",
+		"Docs → https://docs.applonelabs.com/\nSource → https://github.com/gowave-labs/node",
 		fmt.Sprintf("API Port: %d (mTLS TLSv1.3)", cfg.NodePort),
 		fmt.Sprintf("Xray Core: v%s\nXray Path: %s", ver, processMgr.GetExecPath()),
 		fmt.Sprintf("%dC, %s, %d MB RAM", sysInfo.CPUs, sysInfo.CPUModel, sysInfo.MemoryTotal/(1024*1024)),

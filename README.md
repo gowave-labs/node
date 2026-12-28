@@ -1,3 +1,3 @@
-https://aaasazan.github.io/gowave-docs/install/node/install/
+https://docs.applonelabs.com/install/node/install/
 
-Repo with Ansible playbooks: https://github.com/aaaSaZaN/gowave-ansible.
+Repo with Ansible playbooks: https://github.com/gowave-labs/ansible.

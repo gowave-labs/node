@@ -4,12 +4,12 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"github.com/aaaSaZaN/gowave-node/internal/apiutil"
+	"github.com/gowave-labs/node/internal/apiutil"
 	"net/http"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/plugin"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
+	"github.com/gowave-labs/node/internal/plugin"
+	"github.com/gowave-labs/node/internal/xray"
 )
 
 type StatsService struct {

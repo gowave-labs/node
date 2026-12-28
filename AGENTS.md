@@ -4,8 +4,8 @@ This is gowave-node, the Go node control plane for GoWave with
 the v3.4.2 node protocol as its compatibility baseline. Xray runs as a separate
 executable, not as an embedded Go server. Native Linux/systemd is the primary
 deployment; existing s6 installations are also supported. The Go module path is
-`github.com/aaaSaZaN/gowave-node`, while published node assets come from
-`aaaSaZaN/gowave-node`.
+`github.com/gowave-labs/node`, while published node assets come from
+`gowave-labs/node`.
 
 No pre-existing agent, Cursor, Claude, or Copilot rule files were found during
 this analysis. See `README.md` for the environment variable table and operator

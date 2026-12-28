@@ -8,9 +8,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/updater"
+	"github.com/gowave-labs/node/internal/xray"
 )
 
 func RunUpdateCLI(currentVersion string, args []string) {

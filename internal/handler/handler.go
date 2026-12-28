@@ -7,9 +7,9 @@ import (
 	"errors"
 	"log"
 
-	"github.com/aaaSaZaN/gowave-node/internal/apiutil"
-	"github.com/aaaSaZaN/gowave-node/internal/plugin"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
+	"github.com/gowave-labs/node/internal/apiutil"
+	"github.com/gowave-labs/node/internal/plugin"
+	"github.com/gowave-labs/node/internal/xray"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 	"net/http"

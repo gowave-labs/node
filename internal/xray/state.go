@@ -4,7 +4,7 @@ import (
 	"log"
 	"sync"
 
-	"github.com/aaaSaZaN/gowave-node/internal/hashedset"
+	"github.com/gowave-labs/node/internal/hashedset"
 )
 
 type InboundHashInfo struct {

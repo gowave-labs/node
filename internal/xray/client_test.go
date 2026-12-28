@@ -3,9 +3,9 @@ package xray
 import (
 	"context"
 	"errors"
-	"github.com/aaaSaZaN/gowave-node/internal/testutil"
-	stats "github.com/aaaSaZaN/gowave-node/internal/xrayapi"
-	hysteria "github.com/aaaSaZaN/gowave-node/internal/xrayapi/hysteria"
+	"github.com/gowave-labs/node/internal/testutil"
+	stats "github.com/gowave-labs/node/internal/xrayapi"
+	hysteria "github.com/gowave-labs/node/internal/xrayapi/hysteria"
 	proxymancommand "github.com/xtls/xray-core/app/proxyman/command"
 	"github.com/xtls/xray-core/proxy/shadowsocks_2022"
 	"google.golang.org/protobuf/proto"

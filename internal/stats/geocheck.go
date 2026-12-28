@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
+	"github.com/gowave-labs/node/internal/updater"
 )
 
 // geocheckPath is the legacy location used by the upstream node image.

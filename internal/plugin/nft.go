@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
+	"github.com/gowave-labs/node/internal/updater"
 	"log"
 	"net/netip"
 	"os/exec"

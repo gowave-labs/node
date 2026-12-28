@@ -12,8 +12,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
 	"github.com/golang-jwt/jwt/v5"
+	"github.com/gowave-labs/node/internal/config"
 )
 
 type AuthManager struct {

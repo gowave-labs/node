@@ -3,7 +3,7 @@ package updater
 import (
 	"context"
 	"fmt"
-	"github.com/aaaSaZaN/gowave-node/internal/config"
+	"github.com/gowave-labs/node/internal/config"
 	"os"
 	"os/exec"
 	"path/filepath"

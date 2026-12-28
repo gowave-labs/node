@@ -16,11 +16,11 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/logger"
-	"github.com/aaaSaZaN/gowave-node/internal/plugin"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
 	"github.com/go-chi/chi/v5"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/logger"
+	"github.com/gowave-labs/node/internal/plugin"
+	"github.com/gowave-labs/node/internal/xray"
 )
 
 var sourceRegex = regexp.MustCompile(`^(?:(?:tcp|udp):)?(?:\[(.+?)\]|(.+?))(?::(\d+))?$`)

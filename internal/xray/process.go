@@ -16,9 +16,9 @@ import (
 	"time"
 
 	"errors"
-	"github.com/aaaSaZaN/gowave-node/internal/config"
-	"github.com/aaaSaZaN/gowave-node/internal/logger"
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
+	"github.com/gowave-labs/node/internal/config"
+	"github.com/gowave-labs/node/internal/logger"
+	"github.com/gowave-labs/node/internal/updater"
 	"syscall"
 )
 

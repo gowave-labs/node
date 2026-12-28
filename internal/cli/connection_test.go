@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/aaaSaZaN/gowave-node/internal/config"
+	"github.com/gowave-labs/node/internal/config"
 )
 
 func readinessServer(t *testing.T, handler http.HandlerFunc) {

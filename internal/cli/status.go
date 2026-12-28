@@ -9,8 +9,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/aaaSaZaN/gowave-node/internal/updater"
-	"github.com/aaaSaZaN/gowave-node/internal/xray"
+	"github.com/gowave-labs/node/internal/updater"
+	"github.com/gowave-labs/node/internal/xray"
 )
 
 func RunStatusCLI(version string) {
